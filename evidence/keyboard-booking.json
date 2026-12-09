@@ -1,0 +1,30 @@
+{
+  "reviewer": "键盘评审-赵",
+  "expectedRoomId": "B1-R05",
+  "expectedSlotId": "B1-R05@1793016000000",
+  "focusOnConfirm": {
+    "tag": "BUTTON",
+    "id": "confirm-booking",
+    "slotId": null,
+    "roomId": null,
+    "roomButton": null,
+    "text": "确认安静时段并生成凭条",
+    "rect": {
+      "x": 1083,
+      "y": 774.015625,
+      "width": 306,
+      "height": 42.796875
+    }
+  },
+  "httpStatus": 201,
+  "code": "RR-3D19A79F",
+  "receipt": {
+    "roomId": "B1-R05",
+    "slotId": "B1-R05@1793016000000",
+    "roomName": "合奏小厅 105",
+    "wallIdentity": "2026-10-26 08:00–09:00 @ America/New_York (-04:00)",
+    "timezone": "America/New_York",
+    "startUtc": "2026-10-26T12:00:00.000Z",
+    "verified": true
+  }
+}

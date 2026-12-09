@@ -1,0 +1,26 @@
+{
+  "name": "campus-rehearsal-booking-station",
+  "version": "1.0.0",
+  "description": "Local campus rehearsal space booking station with timezone-safe duplicate wall times, race-safe receipts, responsive consistency, and Chrome acceptance evidence.",
+  "type": "module",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "test": "node scripts/accept.js",
+    "accept": "node scripts/accept.js",
+    "dev": "PORT=4173 STATE_FILE=data/booking-state.json node server/server.js",
+    "verify:har": "node scripts/analyze-har.js evidence/network-waterfall.har"
+  },
+  "keywords": [
+    "booking",
+    "calendar",
+    "timezone",
+    "playwright",
+    "acceptance"
+  ],
+  "author": "Campus Rehearsal Station",
+  "license": "MIT",
+  "devDependencies": {
+    "playwright": "^1.65.2"
+  }
+}

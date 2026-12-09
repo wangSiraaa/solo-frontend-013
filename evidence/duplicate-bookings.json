@@ -1,0 +1,30 @@
+{
+  "duplicateWall": {
+    "wallKey": "2026-11-01T01:00",
+    "wallStart": "01:00",
+    "wallEnd": "01:45",
+    "samePrintedWallTime": true
+  },
+  "first": {
+    "code": "RR-13A2D390",
+    "reviewer": "评审员-林一",
+    "slotId": "B1-R01@1793509200000",
+    "startUtc": "2026-11-01T05:00:00.000Z",
+    "endUtc": "2026-11-01T05:45:00.000Z",
+    "offsetMinutes": -240,
+    "tzAbbr": "EDT",
+    "timezone": "America/New_York",
+    "handoff": "handed"
+  },
+  "second": {
+    "code": "RR-6E4E8063",
+    "reviewer": "评审员-周岚",
+    "slotId": "B1-R01@1793512800000",
+    "startUtc": "2026-11-01T06:00:00.000Z",
+    "endUtc": "2026-11-01T06:45:00.000Z",
+    "offsetMinutes": -300,
+    "tzAbbr": "EST",
+    "timezone": "America/New_York",
+    "handoff": "handed"
+  }
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "index": 1,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "passed": true,
+    "audit": {
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "scrollHeight": 2318,
+      "focusedSlot": "B1-R05@1793016000000",
+      "focusedRoom": "B1-R05",
+      "focusVisible": true,
+      "focusRect": {
+        "x": 354,
+        "y": -43.40625,
+        "width": 158.75,
+        "height": 89.203125
+      },
+      "panelRoom": "B1-R05",
+      "panelSlot": "B1-R05@1793016000000",
+      "roomCount": 5,
+      "roomNonZero": 5,
+      "roomInViewport": 5,
+      "slotCount": 38,
+      "slotNonZero": 38,
+      "slotInViewport": 18,
+      "expected": {
+        "roomId": "B1-R05",
+        "slotId": "B1-R05@1793016000000"
+      }
+    }
+  },
+  {
+    "index": 2,
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "passed": true,
+    "audit": {
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "scrollHeight": 5503,
+      "focusedSlot": "B1-R05@1793016000000",
+      "focusedRoom": "B1-R05",
+      "focusVisible": true,
+      "focusRect": {
+        "x": 36,
+        "y": 330.4375,
+        "width": 318,
+        "height": 85.65625
+      },
+      "panelRoom": "B1-R05",
+      "panelSlot": "B1-R05@1793016000000",
+      "roomCount": 5,
+      "roomNonZero": 5,
+      "roomInViewport": 0,
+      "slotCount": 38,
+      "slotNonZero": 38,
+      "slotInViewport": 5,
+      "expected": {
+        "roomId": "B1-R05",
+        "slotId": "B1-R05@1793016000000"
+      }
+    }
+  },
+  {
+    "index": 3,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "passed": true,
+    "audit": {
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "scrollHeight": 2318,
+      "focusedSlot": "B1-R05@1793016000000",
+      "focusedRoom": "B1-R05",
+      "focusVisible": true,
+      "focusRect": {
+        "x": 354,
+        "y": -261.40625,
+        "width": 158.75,
+        "height": 89.203125
+      },
+      "panelRoom": "B1-R05",
+      "panelSlot": "B1-R05@1793016000000",
+      "roomCount": 5,
+      "roomNonZero": 5,
+      "roomInViewport": 5,
+      "slotCount": 38,
+      "slotNonZero": 38,
+      "slotInViewport": 18,
+      "expected": {
+        "roomId": "B1-R05",
+        "slotId": "B1-R05@1793016000000"
+      }
+    }
+  },
+  {
+    "index": 4,
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "passed": true,
+    "audit": {
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "scrollHeight": 5503,
+      "focusedSlot": "B1-R05@1793016000000",
+      "focusedRoom": "B1-R05",
+      "focusVisible": true,
+      "focusRect": {
+        "x": 36,
+        "y": 317.4375,
+        "width": 318,
+        "height": 85.65625
+      },
+      "panelRoom": "B1-R05",
+      "panelSlot": "B1-R05@1793016000000",
+      "roomCount": 5,
+      "roomNonZero": 5,
+      "roomInViewport": 0,
+      "slotCount": 38,
+      "slotNonZero": 38,
+      "slotInViewport": 5,
+      "expected": {
+        "roomId": "B1-R05",
+        "slotId": "B1-R05@1793016000000"
+      }
+    }
+  },
+  {
+    "index": 5,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "passed": true,
+    "audit": {
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "scrollHeight": 2318,
+      "focusedSlot": "B1-R05@1793016000000",
+      "focusedRoom": "B1-R05",
+      "focusVisible": true,
+      "focusRect": {
+        "x": 354,
+        "y": -261.40625,
+        "width": 158.75,
+        "height": 89.203125
+      },
+      "panelRoom": "B1-R05",
+      "panelSlot": "B1-R05@1793016000000",
+      "roomCount": 5,
+      "roomNonZero": 5,
+      "roomInViewport": 5,
+      "slotCount": 38,
+      "slotNonZero": 38,
+      "slotInViewport": 18,
+      "expected": {
+        "roomId": "B1-R05",
+        "slotId": "B1-R05@1793016000000"
+      }
+    }
+  },
+  {
+    "index": 6,
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "passed": true,
+    "audit": {
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "scrollHeight": 5503,
+      "focusedSlot": "B1-R05@1793016000000",
+      "focusedRoom": "B1-R05",
+      "focusVisible": true,
+      "focusRect": {
+        "x": 36,
+        "y": 317.4375,
+        "width": 318,
+        "height": 85.65625
+      },
+      "panelRoom": "B1-R05",
+      "panelSlot": "B1-R05@1793016000000",
+      "roomCount": 5,
+      "roomNonZero": 5,
+      "roomInViewport": 0,
+      "slotCount": 38,
+      "slotNonZero": 38,
+      "slotInViewport": 5,
+      "expected": {
+        "roomId": "B1-R05",
+        "slotId": "B1-R05@1793016000000"
+      }
+    }
+  },
+  {
+    "index": 7,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "passed": true,
+    "audit": {
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "scrollHeight": 2318,
+      "focusedSlot": "B1-R05@1793016000000",
+      "focusedRoom": "B1-R05",
+      "focusVisible": true,
+      "focusRect": {
+        "x": 354,
+        "y": -261.40625,
+        "width": 158.75,
+        "height": 89.203125
+      },
+      "panelRoom": "B1-R05",
+      "panelSlot": "B1-R05@1793016000000",
+      "roomCount": 5,
+      "roomNonZero": 5,
+      "roomInViewport": 5,
+      "slotCount": 38,
+      "slotNonZero": 38,
+      "slotInViewport": 18,
+      "expected": {
+        "roomId": "B1-R05",
+        "slotId": "B1-R05@1793016000000"
+      }
+    }
+  },
+  {
+    "index": 8,
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "passed": true,
+    "audit": {
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "scrollHeight": 5503,
+      "focusedSlot": "B1-R05@1793016000000",
+      "focusedRoom": "B1-R05",
+      "focusVisible": true,
+      "focusRect": {
+        "x": 36,
+        "y": 317.4375,
+        "width": 318,
+        "height": 85.65625
+      },
+      "panelRoom": "B1-R05",
+      "panelSlot": "B1-R05@1793016000000",
+      "roomCount": 5,
+      "roomNonZero": 5,
+      "roomInViewport": 0,
+      "slotCount": 38,
+      "slotNonZero": 38,
+      "slotInViewport": 5,
+      "expected": {
+        "roomId": "B1-R05",
+        "slotId": "B1-R05@1793016000000"
+      }
+    }
+  }
+]

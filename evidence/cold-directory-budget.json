@@ -1,0 +1,34 @@
+{
+  "elapsedMs": 3000,
+  "scriptBytesDecoded": 13767,
+  "limitBytes": 147456,
+  "scripts": [
+    {
+      "name": "http://127.0.0.1:4173/js/bootstrap.js",
+      "file": "bootstrap.js",
+      "decodedBodySize": 4967,
+      "encodedBodySize": 4967,
+      "transferSize": 5267,
+      "durationMs": 7
+    },
+    {
+      "name": "http://127.0.0.1:4173/js/api.js",
+      "file": "api.js",
+      "decodedBodySize": 3228,
+      "encodedBodySize": 3228,
+      "transferSize": 3528,
+      "durationMs": 6
+    },
+    {
+      "name": "http://127.0.0.1:4173/js/directory.js",
+      "file": "directory.js",
+      "decodedBodySize": 5572,
+      "encodedBodySize": 5572,
+      "transferSize": 5872,
+      "durationMs": 5
+    }
+  ],
+  "apiPaths": [
+    "/api/buildings"
+  ]
+}

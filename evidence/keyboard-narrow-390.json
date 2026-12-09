@@ -1,0 +1,66 @@
+{
+  "target": {
+    "roomId": "B1-R05",
+    "slotId": "B1-R05@1793016000000"
+  },
+  "focusAfterEnter": {
+    "tag": "BUTTON",
+    "id": null,
+    "slotId": "B1-R05@1793016000000",
+    "roomId": "B1-R05",
+    "roomButton": null,
+    "text": "08:00–09:00\n        EDT UTC−04:00\n        可预约 · 安静",
+    "rect": {
+      "x": 36,
+      "y": 1168.4375,
+      "width": 318,
+      "height": 85.65625
+    }
+  },
+  "panel": {
+    "panelRoom": "B1-R05",
+    "panelSlot": "B1-R05@1793016000000",
+    "controller": {
+      "roomId": "B1-R05",
+      "slotId": "B1-R05@1793016000000",
+      "wallKey": "2026-10-26T08:00",
+      "roomName": "合奏小厅 105",
+      "slot": {
+        "id": "B1-R05@1793016000000",
+        "roomId": "B1-R05",
+        "buildingId": "B1",
+        "weekStart": "2026-10-26",
+        "dayIndex": 0,
+        "quiet": true,
+        "tags": [
+          "合奏",
+          "演出",
+          "安静"
+        ],
+        "date": "2026-10-26",
+        "endDate": "2026-10-26",
+        "wallStart": "08:00",
+        "wallEnd": "09:00",
+        "wallKey": "2026-10-26T08:00",
+        "endWallKey": "2026-10-26T09:00",
+        "startUtc": "2026-10-26T12:00:00.000Z",
+        "endUtc": "2026-10-26T13:00:00.000Z",
+        "durationMin": 60,
+        "timeZone": "America/New_York",
+        "offsetMinutes": -240,
+        "endOffsetMinutes": -240,
+        "tzAbbr": "EDT",
+        "endTzAbbr": "EDT",
+        "occurrence": null,
+        "repeatedWall": false,
+        "kind": "regular"
+      },
+      "availability": {
+        "effectiveStatus": "available",
+        "status": "available",
+        "roomEnabled": true
+      }
+    }
+  },
+  "match": true
+}

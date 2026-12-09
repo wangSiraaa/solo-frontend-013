@@ -1,0 +1,35 @@
+{
+  "slot": {
+    "id": "B4-R01@1796043600000",
+    "roomId": "B4-R01",
+    "wall": "2026-11-30 08:00-09:00",
+    "startUtc": "2026-11-30T13:00:00.000Z",
+    "timezone": "America/New_York"
+  },
+  "outcomes": [
+    {
+      "reviewer": "评审员-甲",
+      "viewport": "390x844",
+      "httpStatus": 201,
+      "code": "RR-930182CC",
+      "errorCode": null,
+      "existingReceipt": null
+    },
+    {
+      "reviewer": "评审员-乙",
+      "viewport": "1440x900",
+      "httpStatus": 409,
+      "code": null,
+      "errorCode": "SLOT_TAKEN",
+      "existingReceipt": "RR-930182CC"
+    }
+  ],
+  "winnerCode": "RR-930182CC",
+  "activeServerBookings": [
+    {
+      "code": "RR-930182CC",
+      "reviewer": "评审员-甲",
+      "status": "confirmed"
+    }
+  ]
+}

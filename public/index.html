@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#17324d" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>校园排练空间预约站 · 评审交接与值班台核对</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳到主要内容</a>
+    <header class="app-header" data-app-header>
+      <button id="back-btn" class="back-btn" type="button" aria-label="返回楼宇目录" title="返回楼宇目录">
+        <span aria-hidden="true">←</span><span class="back-label">返回目录</span>
+      </button>
+      <div class="brand" aria-label="校园排练空间预约站">
+        <span class="brand-mark" aria-hidden="true">♪</span>
+        <span class="brand-text">
+          <strong>校园排练空间</strong>
+          <small>12 周学期目录 · 时区与凭条交接</small>
+        </span>
+      </div>
+      <div class="search-wrap" data-search-wrap>
+        <label class="visually-hidden" for="catalog-search">搜索楼宇、房间或标签</label>
+        <input
+          id="catalog-search"
+          class="catalog-search"
+          type="search"
+          inputmode="search"
+          autocomplete="off"
+          placeholder="搜索楼宇、房间或标签"
+          aria-describedby="search-help"
+        />
+        <span id="search-help" class="search-help">目录 / 当前日历筛选</span>
+      </div>
+      <nav class="role-nav" aria-label="角色入口">
+        <a class="nav-link" href="#/desk" data-role-link="desk">值班台</a>
+        <a class="nav-link nav-link--quiet" href="#/" data-role-link="reviewer">评审目录</a>
+      </nav>
+    </header>
+
+    <main id="main-content" class="main" tabindex="-1">
+      <div id="view" class="view" aria-live="polite"></div>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <div id="announcer" class="visually-hidden" aria-live="assertive"></div>
+
+    <script type="module" src="/js/bootstrap.js"></script>
+  </body>
+</html>

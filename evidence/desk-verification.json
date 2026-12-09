@@ -1,0 +1,98 @@
+{
+  "verified": {
+    "RR-13A2D390": {
+      "code": "RR-13A2D390",
+      "verified": true,
+      "checks": {
+        "receiptExists": true,
+        "roomIdMatches": true,
+        "slotIdMatches": true,
+        "wallTimeIdentityMatches": true,
+        "timeZoneMatches": true,
+        "actualInstantMatches": true,
+        "reservationActive": true,
+        "roomCurrentlyEnabled": true
+      },
+      "deskStatus": "received",
+      "handoffStatus": "handed",
+      "roomId": "B1-R01",
+      "slotId": "B1-R01@1793509200000",
+      "timezone": "America/New_York",
+      "startUtc": "2026-11-01T05:00:00.000Z"
+    },
+    "RR-6E4E8063": {
+      "code": "RR-6E4E8063",
+      "verified": true,
+      "checks": {
+        "receiptExists": true,
+        "roomIdMatches": true,
+        "slotIdMatches": true,
+        "wallTimeIdentityMatches": true,
+        "timeZoneMatches": true,
+        "actualInstantMatches": true,
+        "reservationActive": true,
+        "roomCurrentlyEnabled": true
+      },
+      "deskStatus": "received",
+      "handoffStatus": "handed",
+      "roomId": "B1-R01",
+      "slotId": "B1-R01@1793512800000",
+      "timezone": "America/New_York",
+      "startUtc": "2026-11-01T06:00:00.000Z"
+    },
+    "RR-930182CC": {
+      "code": "RR-930182CC",
+      "verified": true,
+      "checks": {
+        "receiptExists": true,
+        "roomIdMatches": true,
+        "slotIdMatches": true,
+        "wallTimeIdentityMatches": true,
+        "timeZoneMatches": true,
+        "actualInstantMatches": true,
+        "reservationActive": true,
+        "roomCurrentlyEnabled": true
+      },
+      "deskStatus": "received",
+      "handoffStatus": "handed",
+      "roomId": "B4-R01",
+      "slotId": "B4-R01@1796043600000",
+      "timezone": "America/New_York",
+      "startUtc": "2026-11-30T13:00:00.000Z"
+    },
+    "RR-25234826": {
+      "code": "RR-25234826",
+      "verified": true,
+      "checks": {
+        "receiptExists": true,
+        "roomIdMatches": true,
+        "slotIdMatches": true,
+        "wallTimeIdentityMatches": true,
+        "timeZoneMatches": true,
+        "actualInstantMatches": true,
+        "reservationActive": true,
+        "roomCurrentlyEnabled": true
+      },
+      "deskStatus": "received",
+      "handoffStatus": "handed",
+      "roomId": "B4-R02",
+      "slotId": "B4-R02@1796043600000",
+      "timezone": "America/New_York",
+      "startUtc": "2026-11-30T13:00:00.000Z"
+    }
+  },
+  "stale": {
+    "code": "RR-1CF5569D",
+    "status": "released",
+    "checks": {
+      "receiptExists": true,
+      "roomIdMatches": true,
+      "slotIdMatches": true,
+      "wallTimeIdentityMatches": true,
+      "timeZoneMatches": true,
+      "actualInstantMatches": true,
+      "reservationActive": false,
+      "roomCurrentlyEnabled": true
+    }
+  }
+}

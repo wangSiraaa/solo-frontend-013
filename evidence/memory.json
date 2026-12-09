@@ -1,0 +1,52 @@
+{
+  "gcAvailable": true,
+  "baseline": {
+    "usedJSHeapSize": 2012528,
+    "totalJSHeapSize": 4085236,
+    "jsHeapSizeLimit": 4395630592
+  },
+  "after": {
+    "usedJSHeapSize": 2443498,
+    "totalJSHeapSize": 6740878,
+    "jsHeapSizeLimit": 4395630592
+  },
+  "baselineUsedJSHeapBytes": 2012528,
+  "afterUsedJSHeapBytes": 2443498,
+  "retainedExtraBytes": 430970,
+  "retainedExtraMiB": 0.411,
+  "limitMiB": 16,
+  "roundTrips": [
+    {
+      "round": 1,
+      "buildingId": "B2"
+    },
+    {
+      "round": 2,
+      "buildingId": "B3"
+    },
+    {
+      "round": 3,
+      "buildingId": "B4"
+    },
+    {
+      "round": 4,
+      "buildingId": "B1"
+    },
+    {
+      "round": 5,
+      "buildingId": "B2"
+    },
+    {
+      "round": 6,
+      "buildingId": "B3"
+    },
+    {
+      "round": 7,
+      "buildingId": "B4"
+    },
+    {
+      "round": 8,
+      "buildingId": "B1"
+    }
+  ]
+}

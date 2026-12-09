@@ -1,0 +1,8 @@
+node_modules/
+*.log
+.DS_Store
+data/*.json
+.runtime/
+coverage/
+playwright-report/
+test-results/

@@ -1,0 +1,387 @@
+{
+  "cold-directory": {
+    "requestCount": 6,
+    "failedCount": 0,
+    "api": [
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/buildings"
+      }
+    ],
+    "scriptCount": 3,
+    "documentCount": 1
+  },
+  "first-available": {
+    "requestCount": 6,
+    "failedCount": 0,
+    "api": [
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/calendar?buildingId=B1&week=2026-10-26"
+      },
+      {
+        "method": "POST",
+        "status": 201,
+        "path": "/api/reservations"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/receipts/RR-13A2D390"
+      },
+      {
+        "method": "POST",
+        "status": 200,
+        "path": "/api/reservations/RR-3D19A79F/handoff"
+      },
+      {
+        "method": "POST",
+        "status": 200,
+        "path": "/api/reservations/RR-13A2D390/handoff"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/receipts/RR-13A2D390"
+      }
+    ],
+    "scriptCount": 0,
+    "documentCount": 0
+  },
+  "warm-return": {
+    "requestCount": 6,
+    "failedCount": 0,
+    "api": [
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/calendar?buildingId=B1&week=2026-10-26"
+      }
+    ],
+    "scriptCount": 3,
+    "documentCount": 1
+  },
+  "race": {
+    "requestCount": 19,
+    "failedCount": 0,
+    "api": [
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/calendar?buildingId=B4&week=2026-11-30"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/calendar?buildingId=B4&week=2026-11-30"
+      },
+      {
+        "method": "POST",
+        "status": 201,
+        "path": "/api/reservations"
+      },
+      {
+        "method": "POST",
+        "status": 409,
+        "path": "/api/reservations"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/calendar?buildingId=B4&week=2026-11-30"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/receipts/RR-930182CC"
+      },
+      {
+        "method": "POST",
+        "status": 200,
+        "path": "/api/reservations/RR-930182CC/handoff"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/receipts/RR-930182CC"
+      }
+    ],
+    "scriptCount": 7,
+    "documentCount": 2
+  },
+  "direct-far-week": {
+    "requestCount": 7,
+    "failedCount": 0,
+    "api": [
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/receipts/RR-25234826"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/calendar?buildingId=B4&week=2026-11-30"
+      }
+    ],
+    "scriptCount": 3,
+    "documentCount": 1
+  },
+  "stale-state": {
+    "requestCount": 18,
+    "failedCount": 0,
+    "api": [
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/calendar?buildingId=B3&week=2026-09-14"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/calendar?buildingId=B3&week=2026-09-14"
+      },
+      {
+        "method": "POST",
+        "status": 200,
+        "path": "/api/reservations/RR-1CF5569D/release"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/calendar?buildingId=B3&week=2026-09-14"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/calendar?buildingId=B1&week=2026-10-26"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/calendar?buildingId=B1&week=2026-10-26"
+      },
+      {
+        "method": "POST",
+        "status": 200,
+        "path": "/api/rooms/B1-R03/maintenance"
+      },
+      {
+        "method": "POST",
+        "status": 200,
+        "path": "/api/rooms/B1-R03/maintenance"
+      }
+    ],
+    "scriptCount": 6,
+    "documentCount": 2
+  },
+  "desk-handoff": {
+    "requestCount": 19,
+    "failedCount": 0,
+    "api": [
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/desk/queue"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/receipts/RR-13A2D390"
+      },
+      {
+        "method": "POST",
+        "status": 200,
+        "path": "/api/desk/receipts/RR-13A2D390/receive"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/desk/queue"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/receipts/RR-6E4E8063"
+      },
+      {
+        "method": "POST",
+        "status": 200,
+        "path": "/api/desk/receipts/RR-6E4E8063/receive"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/desk/queue"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/receipts/RR-930182CC"
+      },
+      {
+        "method": "POST",
+        "status": 200,
+        "path": "/api/desk/receipts/RR-930182CC/receive"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/desk/queue"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/receipts/RR-25234826"
+      },
+      {
+        "method": "POST",
+        "status": 200,
+        "path": "/api/desk/receipts/RR-25234826/receive"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/desk/queue"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/receipts/RR-1CF5569D"
+      }
+    ],
+    "scriptCount": 3,
+    "documentCount": 1
+  },
+  "persistence-refresh": {
+    "requestCount": 12,
+    "failedCount": 0,
+    "api": [
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/receipts/RR-13A2D390"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/receipts/RR-13A2D390"
+      }
+    ],
+    "scriptCount": 6,
+    "documentCount": 2
+  },
+  "memory-roundtrip": {
+    "requestCount": 23,
+    "failedCount": 0,
+    "api": [
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/buildings"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/calendar?buildingId=B2&week=2026-09-14"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/buildings"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/calendar?buildingId=B3&week=2026-09-14"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/buildings"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/calendar?buildingId=B4&week=2026-09-14"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/buildings"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/calendar?buildingId=B1&week=2026-09-14"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/buildings"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/calendar?buildingId=B2&week=2026-09-14"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/buildings"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/calendar?buildingId=B3&week=2026-09-14"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/buildings"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/calendar?buildingId=B4&week=2026-09-14"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/buildings"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/calendar?buildingId=B1&week=2026-09-14"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/buildings"
+      }
+    ],
+    "scriptCount": 4,
+    "documentCount": 1
+  },
+  "browser-back": {
+    "requestCount": 2,
+    "failedCount": 0,
+    "api": [
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/calendar?buildingId=B1&week=2026-10-26"
+      },
+      {
+        "method": "GET",
+        "status": 200,
+        "path": "/api/receipts/RR-6E4E8063"
+      }
+    ],
+    "scriptCount": 0,
+    "documentCount": 0
+  }
+}

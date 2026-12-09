@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "revision": 19,
+  "reservations": {
+    "RR-25234826": {
+      "code": "RR-25234826",
+      "id": "RR-25234826",
+      "slotId": "B4-R02@1796043600000",
+      "buildingId": "B4",
+      "roomId": "B4-R02",
+      "slot": {
+        "id": "B4-R02@1796043600000",
+        "roomId": "B4-R02",
+        "buildingId": "B4",
+        "weekStart": "2026-11-30",
+        "dayIndex": 0,
+        "quiet": true,
+        "tags": [
+          "小组",
+          "安静"
+        ],
+        "date": "2026-11-30",
+        "endDate": "2026-11-30",
+        "wallStart": "08:00",
+        "wallEnd": "09:00",
+        "wallKey": "2026-11-30T08:00",
+        "endWallKey": "2026-11-30T09:00",
+        "startUtc": "2026-11-30T13:00:00.000Z",
+        "endUtc": "2026-11-30T14:00:00.000Z",
+        "durationMin": 60,
+        "timeZone": "America/New_York",
+        "offsetMinutes": -300,
+        "endOffsetMinutes": -300,
+        "tzAbbr": "EST",
+        "endTzAbbr": "EST",
+        "occurrence": null,
+        "repeatedWall": false,
+        "kind": "regular",
+        "roomName": "小组排练室 402",
+        "roomShortName": "Group 402"
+      },
+      "reviewer": {
+        "id": "far-reviewer",
+        "name": "远周交接员"
+      },
+      "status": "confirmed",
+      "idempotencyKey": null,
+      "createdAt": "2026-12-09T14:35:46.709Z",
+      "updatedAt": "2026-12-09T14:36:08.465Z",
+      "releasedAt": null,
+      "releaseReason": null,
+      "handoff": {
+        "status": "handed",
+        "at": "2026-12-09T14:35:46.712Z",
+        "by": "远周交接员"
+      },
+      "desk": {
+        "status": "received",
+        "at": "2026-12-09T14:36:08.465Z",
+        "by": "当班值班员"
+      }
+    },
+    "RR-3D19A79F": {
+      "code": "RR-3D19A79F",
+      "id": "RR-3D19A79F",
+      "slotId": "B1-R05@1793016000000",
+      "buildingId": "B1",
+      "roomId": "B1-R05",
+      "slot": {
+        "id": "B1-R05@1793016000000",
+        "roomId": "B1-R05",
+        "buildingId": "B1",
+        "weekStart": "2026-10-26",
+        "dayIndex": 0,
+        "quiet": true,
+        "tags": [
+          "合奏",
+          "演出",
+          "安静"
+        ],
+        "date": "2026-10-26",
+        "endDate": "2026-10-26",
+        "wallStart": "08:00",
+        "wallEnd": "09:00",
+        "wallKey": "2026-10-26T08:00",
+        "endWallKey": "2026-10-26T09:00",
+        "startUtc": "2026-10-26T12:00:00.000Z",
+        "endUtc": "2026-10-26T13:00:00.000Z",
+        "durationMin": 60,
+        "timeZone": "America/New_York",
+        "offsetMinutes": -240,
+        "endOffsetMinutes": -240,
+        "tzAbbr": "EDT",
+        "endTzAbbr": "EDT",
+        "occurrence": null,
+        "repeatedWall": false,
+        "kind": "regular",
+        "roomName": "合奏小厅 105",
+        "roomShortName": "Ensemble 105"
+      },
+      "reviewer": {
+        "id": "rv-19836751-a16b-4059-b23c-a58c7cd2437c",
+        "name": "键盘评审-赵"
+      },
+      "status": "confirmed",
+      "idempotencyKey": "book-7fc55bc5-fc23-43b1-aa5a-7bd491602792",
+      "createdAt": "2026-12-09T14:35:53.080Z",
+      "updatedAt": "2026-12-09T14:35:54.117Z",
+      "releasedAt": null,
+      "releaseReason": null,
+      "handoff": {
+        "status": "handed",
+        "at": "2026-12-09T14:35:54.117Z",
+        "by": "键盘评审-赵"
+      },
+      "desk": {
+        "status": "pending",
+        "at": null,
+        "by": null
+      }
+    },
+    "RR-13A2D390": {
+      "code": "RR-13A2D390",
+      "id": "RR-13A2D390",
+      "slotId": "B1-R01@1793509200000",
+      "buildingId": "B1",
+      "roomId": "B1-R01",
+      "slot": {
+        "id": "B1-R01@1793509200000",
+        "roomId": "B1-R01",
+        "buildingId": "B1",
+        "weekStart": "2026-10-26",
+        "dayIndex": 6,
+        "quiet": true,
+        "tags": [
+          "钢琴",
+          "安静",
+          "评审",
+          "DST回拨",
+          "重名墙上时刻"
+        ],
+        "duplicateGroup": "dst-fallback-2026-11-01T01:00",
+        "duplicateIndex": 1,
+        "duplicateLabel": "第一次 01:00（EDT）",
+        "date": "2026-11-01",
+        "endDate": "2026-11-01",
+        "wallStart": "01:00",
+        "wallEnd": "01:45",
+        "wallKey": "2026-11-01T01:00",
+        "endWallKey": "2026-11-01T01:45",
+        "startUtc": "2026-11-01T05:00:00.000Z",
+        "endUtc": "2026-11-01T05:45:00.000Z",
+        "durationMin": 45,
+        "timeZone": "America/New_York",
+        "offsetMinutes": -240,
+        "endOffsetMinutes": -240,
+        "tzAbbr": "EDT",
+        "endTzAbbr": "EDT",
+        "occurrence": 1,
+        "repeatedWall": true,
+        "kind": "dst-repeat",
+        "roomName": "钢琴排练室 101",
+        "roomShortName": "Piano 101"
+      },
+      "reviewer": {
+        "id": "rv-19836751-a16b-4059-b23c-a58c7cd2437c",
+        "name": "评审员-林一"
+      },
+      "status": "confirmed",
+      "idempotencyKey": "book-028a2b23-b4a4-4e20-828b-cebe2f085d92",
+      "createdAt": "2026-12-09T14:35:54.026Z",
+      "updatedAt": "2026-12-09T14:36:04.533Z",
+      "releasedAt": null,
+      "releaseReason": null,
+      "handoff": {
+        "status": "handed",
+        "at": "2026-12-09T14:35:54.119Z",
+        "by": "评审员-林一"
+      },
+      "desk": {
+        "status": "received",
+        "at": "2026-12-09T14:36:04.533Z",
+        "by": "当班值班员"
+      }
+    },
+    "RR-6E4E8063": {
+      "code": "RR-6E4E8063",
+      "id": "RR-6E4E8063",
+      "slotId": "B1-R01@1793512800000",
+      "buildingId": "B1",
+      "roomId": "B1-R01",
+      "slot": {
+        "id": "B1-R01@1793512800000",
+        "roomId": "B1-R01",
+        "buildingId": "B1",
+        "weekStart": "2026-10-26",
+        "dayIndex": 6,
+        "quiet": true,
+        "tags": [
+          "钢琴",
+          "安静",
+          "评审",
+          "DST回拨",
+          "重名墙上时刻"
+        ],
+        "duplicateGroup": "dst-fallback-2026-11-01T01:00",
+        "duplicateIndex": 2,
+        "duplicateLabel": "第二次 01:00（EST）",
+        "date": "2026-11-01",
+        "endDate": "2026-11-01",
+        "wallStart": "01:00",
+        "wallEnd": "01:45",
+        "wallKey": "2026-11-01T01:00",
+        "endWallKey": "2026-11-01T01:45",
+        "startUtc": "2026-11-01T06:00:00.000Z",
+        "endUtc": "2026-11-01T06:45:00.000Z",
+        "durationMin": 45,
+        "timeZone": "America/New_York",
+        "offsetMinutes": -300,
+        "endOffsetMinutes": -300,
+        "tzAbbr": "EST",
+        "endTzAbbr": "EST",
+        "occurrence": 2,
+        "repeatedWall": true,
+        "kind": "dst-repeat",
+        "roomName": "钢琴排练室 101",
+        "roomShortName": "Piano 101"
+      },
+      "reviewer": {
+        "id": "rv-8382e98c-abf7-4822-bda1-c52f962c351a",
+        "name": "评审员-周岚"
+      },
+      "status": "confirmed",
+      "idempotencyKey": "book-5c82f235-8eeb-4032-bd89-0b95dbb90413",
+      "createdAt": "2026-12-09T14:35:54.907Z",
+      "updatedAt": "2026-12-09T14:36:05.865Z",
+      "releasedAt": null,
+      "releaseReason": null,
+      "handoff": {
+        "status": "handed",
+        "at": "2026-12-09T14:35:54.965Z",
+        "by": "评审员-周岚"
+      },
+      "desk": {
+        "status": "received",
+        "at": "2026-12-09T14:36:05.865Z",
+        "by": "当班值班员"
+      }
+    },
+    "RR-1CF5569D": {
+      "code": "RR-1CF5569D",
+      "id": "RR-1CF5569D",
+      "slotId": "B3-R02@1789387200000",
+      "buildingId": "B3",
+      "roomId": "B3-R02",
+      "slot": {
+        "id": "B3-R02@1789387200000",
+        "roomId": "B3-R02",
+        "buildingId": "B3",
+        "weekStart": "2026-09-14",
+        "dayIndex": 0,
+        "quiet": false,
+        "tags": [
+          "舞蹈",
+          "镜墙"
+        ],
+        "date": "2026-09-14",
+        "endDate": "2026-09-14",
+        "wallStart": "08:00",
+        "wallEnd": "09:00",
+        "wallKey": "2026-09-14T08:00",
+        "endWallKey": "2026-09-14T09:00",
+        "startUtc": "2026-09-14T12:00:00.000Z",
+        "endUtc": "2026-09-14T13:00:00.000Z",
+        "durationMin": 60,
+        "timeZone": "America/New_York",
+        "offsetMinutes": -240,
+        "endOffsetMinutes": -240,
+        "tzAbbr": "EDT",
+        "endTzAbbr": "EDT",
+        "occurrence": null,
+        "repeatedWall": false,
+        "kind": "regular",
+        "roomName": "舞蹈二厅 302",
+        "roomShortName": "Dance B 302"
+      },
+      "reviewer": {
+        "id": "stale-release-reviewer",
+        "name": "迟复测试员"
+      },
+      "status": "released",
+      "idempotencyKey": null,
+      "createdAt": "2026-12-09T14:35:55.938Z",
+      "updatedAt": "2026-12-09T14:35:56.567Z",
+      "releasedAt": "2026-12-09T14:35:56.567Z",
+      "releaseReason": "评审在日历中松开时段",
+      "handoff": {
+        "status": "none",
+        "at": null,
+        "by": null
+      },
+      "desk": {
+        "status": "pending",
+        "at": null,
+        "by": null
+      }
+    },
+    "RR-930182CC": {
+      "code": "RR-930182CC",
+      "id": "RR-930182CC",
+      "slotId": "B4-R01@1796043600000",
+      "buildingId": "B4",
+      "roomId": "B4-R01",
+      "slot": {
+        "id": "B4-R01@1796043600000",
+        "roomId": "B4-R01",
+        "buildingId": "B4",
+        "weekStart": "2026-11-30",
+        "dayIndex": 0,
+        "quiet": true,
+        "tags": [
+          "评审",
+          "研讨",
+          "安静"
+        ],
+        "date": "2026-11-30",
+        "endDate": "2026-11-30",
+        "wallStart": "08:00",
+        "wallEnd": "09:00",
+        "wallKey": "2026-11-30T08:00",
+        "endWallKey": "2026-11-30T09:00",
+        "startUtc": "2026-11-30T13:00:00.000Z",
+        "endUtc": "2026-11-30T14:00:00.000Z",
+        "durationMin": 60,
+        "timeZone": "America/New_York",
+        "offsetMinutes": -300,
+        "endOffsetMinutes": -300,
+        "tzAbbr": "EST",
+        "endTzAbbr": "EST",
+        "occurrence": null,
+        "repeatedWall": false,
+        "kind": "regular",
+        "roomName": "研讨排练室 401",
+        "roomShortName": "Seminar 401"
+      },
+      "reviewer": {
+        "id": "rv-9eeb32a4-d36d-439d-8a2a-24461968038e",
+        "name": "评审员-甲"
+      },
+      "status": "confirmed",
+      "idempotencyKey": "book-5c2dfc67-0e95-45f1-aa30-450d54da8545",
+      "createdAt": "2026-12-09T14:36:03.242Z",
+      "updatedAt": "2026-12-09T14:36:07.164Z",
+      "releasedAt": null,
+      "releaseReason": null,
+      "handoff": {
+        "status": "handed",
+        "at": "2026-12-09T14:36:03.334Z",
+        "by": "评审员-甲"
+      },
+      "desk": {
+        "status": "received",
+        "at": "2026-12-09T14:36:07.164Z",
+        "by": "当班值班员"
+      }
+    }
+  },
+  "roomOverrides": {
+    "B1-R03": {
+      "enabled": true,
+      "reason": "维护结束，恢复预约",
+      "updatedAt": "2026-12-09T14:36:02.419Z",
+      "by": "值班台"
+    }
+  },
+  "events": [
+    {
+      "at": "2026-12-09T14:35:46.709Z",
+      "type": "reservation.confirmed",
+      "code": "RR-25234826",
+      "slotId": "B4-R02@1796043600000",
+      "roomId": "B4-R02",
+      "reviewerName": "远周交接员"
+    },
+    {
+      "at": "2026-12-09T14:35:46.712Z",
+      "type": "reservation.handed",
+      "code": "RR-25234826"
+    },
+    {
+      "at": "2026-12-09T14:35:53.080Z",
+      "type": "reservation.confirmed",
+      "code": "RR-3D19A79F",
+      "slotId": "B1-R05@1793016000000",
+      "roomId": "B1-R05",
+      "reviewerName": "键盘评审-赵"
+    },
+    {
+      "at": "2026-12-09T14:35:54.026Z",
+      "type": "reservation.confirmed",
+      "code": "RR-13A2D390",
+      "slotId": "B1-R01@1793509200000",
+      "roomId": "B1-R01",
+      "reviewerName": "评审员-林一"
+    },
+    {
+      "at": "2026-12-09T14:35:54.117Z",
+      "type": "reservation.handed",
+      "code": "RR-3D19A79F"
+    },
+    {
+      "at": "2026-12-09T14:35:54.119Z",
+      "type": "reservation.handed",
+      "code": "RR-13A2D390"
+    },
+    {
+      "at": "2026-12-09T14:35:54.907Z",
+      "type": "reservation.confirmed",
+      "code": "RR-6E4E8063",
+      "slotId": "B1-R01@1793512800000",
+      "roomId": "B1-R01",
+      "reviewerName": "评审员-周岚"
+    },
+    {
+      "at": "2026-12-09T14:35:54.965Z",
+      "type": "reservation.handed",
+      "code": "RR-6E4E8063"
+    },
+    {
+      "at": "2026-12-09T14:35:55.938Z",
+      "type": "reservation.confirmed",
+      "code": "RR-1CF5569D",
+      "slotId": "B3-R02@1789387200000",
+      "roomId": "B3-R02",
+      "reviewerName": "迟复测试员"
+    },
+    {
+      "at": "2026-12-09T14:35:56.567Z",
+      "type": "reservation.released",
+      "code": "RR-1CF5569D",
+      "slotId": "B3-R02@1789387200000",
+      "reason": "评审在日历中松开时段"
+    },
+    {
+      "at": "2026-12-09T14:35:59.950Z",
+      "type": "room.maintenance",
+      "roomId": "B1-R03",
+      "enabled": false,
+      "previousEnabled": true
+    },
+    {
+      "at": "2026-12-09T14:36:02.419Z",
+      "type": "room.maintenance",
+      "roomId": "B1-R03",
+      "enabled": true,
+      "previousEnabled": false
+    },
+    {
+      "at": "2026-12-09T14:36:03.242Z",
+      "type": "reservation.confirmed",
+      "code": "RR-930182CC",
+      "slotId": "B4-R01@1796043600000",
+      "roomId": "B4-R01",
+      "reviewerName": "评审员-甲"
+    },
+    {
+      "at": "2026-12-09T14:36:03.334Z",
+      "type": "reservation.handed",
+      "code": "RR-930182CC"
+    },
+    {
+      "at": "2026-12-09T14:36:04.533Z",
+      "type": "desk.received",
+      "code": "RR-13A2D390",
+      "clerk": "当班值班员"
+    },
+    {
+      "at": "2026-12-09T14:36:05.865Z",
+      "type": "desk.received",
+      "code": "RR-6E4E8063",
+      "clerk": "当班值班员"
+    },
+    {
+      "at": "2026-12-09T14:36:07.164Z",
+      "type": "desk.received",
+      "code": "RR-930182CC",
+      "clerk": "当班值班员"
+    },
+    {
+      "at": "2026-12-09T14:36:08.465Z",
+      "type": "desk.received",
+      "code": "RR-25234826",
+      "clerk": "当班值班员"
+    }
+  ]
+}

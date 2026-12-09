@@ -1,0 +1,1669 @@
+{
+  "startedAt": "2026-12-09T14:35:46.348Z",
+  "environment": {
+    "node": "v20.20.2",
+    "platform": "linux/arm64",
+    "playwright": "1.65.2",
+    "baseUrl": "http://127.0.0.1:4173",
+    "browserVersion": "159.0.8154.6"
+  },
+  "checks": [
+    {
+      "id": "server-health",
+      "title": "本地预约服务器启动并响应 /api/health",
+      "passed": true,
+      "details": {
+        "port": 4173
+      },
+      "at": "2026-12-09T14:35:46.522Z"
+    },
+    {
+      "id": "catalog-scale",
+      "title": "目录至少 18 个房间且连续 12 周、4 栋楼宇",
+      "passed": true,
+      "details": {
+        "rooms": 20,
+        "weeks": 12,
+        "buildings": 4
+      },
+      "at": "2026-12-09T14:35:46.566Z"
+    },
+    {
+      "id": "catalog-duplicate-wall-time",
+      "title": "同一楼宇存在两个墙钟相同但 UTC 瞬间/时区不同的合法时段",
+      "passed": true,
+      "details": {
+        "dup1": {
+          "id": "B1-R01@1793509200000",
+          "roomId": "B1-R01",
+          "buildingId": "B1",
+          "weekStart": "2026-10-26",
+          "dayIndex": 6,
+          "quiet": true,
+          "tags": [
+            "钢琴",
+            "安静",
+            "评审",
+            "DST回拨",
+            "重名墙上时刻"
+          ],
+          "duplicateGroup": "dst-fallback-2026-11-01T01:00",
+          "duplicateIndex": 1,
+          "duplicateLabel": "第一次 01:00（EDT）",
+          "date": "2026-11-01",
+          "endDate": "2026-11-01",
+          "wallStart": "01:00",
+          "wallEnd": "01:45",
+          "wallKey": "2026-11-01T01:00",
+          "endWallKey": "2026-11-01T01:45",
+          "startUtc": "2026-11-01T05:00:00.000Z",
+          "endUtc": "2026-11-01T05:45:00.000Z",
+          "durationMin": 45,
+          "timeZone": "America/New_York",
+          "offsetMinutes": -240,
+          "endOffsetMinutes": -240,
+          "tzAbbr": "EDT",
+          "endTzAbbr": "EDT",
+          "occurrence": 1,
+          "repeatedWall": true,
+          "kind": "dst-repeat"
+        },
+        "dup2": {
+          "id": "B1-R01@1793512800000",
+          "roomId": "B1-R01",
+          "buildingId": "B1",
+          "weekStart": "2026-10-26",
+          "dayIndex": 6,
+          "quiet": true,
+          "tags": [
+            "钢琴",
+            "安静",
+            "评审",
+            "DST回拨",
+            "重名墙上时刻"
+          ],
+          "duplicateGroup": "dst-fallback-2026-11-01T01:00",
+          "duplicateIndex": 2,
+          "duplicateLabel": "第二次 01:00（EST）",
+          "date": "2026-11-01",
+          "endDate": "2026-11-01",
+          "wallStart": "01:00",
+          "wallEnd": "01:45",
+          "wallKey": "2026-11-01T01:00",
+          "endWallKey": "2026-11-01T01:45",
+          "startUtc": "2026-11-01T06:00:00.000Z",
+          "endUtc": "2026-11-01T06:45:00.000Z",
+          "durationMin": 45,
+          "timeZone": "America/New_York",
+          "offsetMinutes": -300,
+          "endOffsetMinutes": -300,
+          "tzAbbr": "EST",
+          "endTzAbbr": "EST",
+          "occurrence": 2,
+          "repeatedWall": true,
+          "kind": "dst-repeat"
+        }
+      },
+      "at": "2026-12-09T14:35:46.566Z"
+    },
+    {
+      "id": "catalog-cross-day",
+      "title": "同一份数据包含跨日时段",
+      "passed": true,
+      "details": {
+        "id": "B2-R02@1789785000000",
+        "roomId": "B2-R02",
+        "buildingId": "B2",
+        "weekStart": "2026-09-14",
+        "dayIndex": 4,
+        "quiet": true,
+        "tags": [
+          "声乐",
+          "钢琴",
+          "跨日",
+          "跨日"
+        ],
+        "date": "2026-09-18",
+        "endDate": "2026-09-19",
+        "wallStart": "22:30",
+        "wallEnd": "00:30",
+        "wallKey": "2026-09-18T22:30",
+        "endWallKey": "2026-09-19T00:30",
+        "startUtc": "2026-09-19T02:30:00.000Z",
+        "endUtc": "2026-09-19T04:30:00.000Z",
+        "durationMin": 120,
+        "timeZone": "America/New_York",
+        "offsetMinutes": -240,
+        "endOffsetMinutes": -240,
+        "tzAbbr": "EDT",
+        "endTzAbbr": "EDT",
+        "occurrence": null,
+        "repeatedWall": false,
+        "kind": "cross-day"
+      },
+      "at": "2026-12-09T14:35:46.566Z"
+    },
+    {
+      "id": "catalog-far-week",
+      "title": "第 12 周远周目录存在且仅返回目标楼宇",
+      "passed": true,
+      "details": {
+        "week": {
+          "index": 12,
+          "total": 12,
+          "start": "2026-11-30",
+          "end": "2026-12-06"
+        },
+        "building": "B4",
+        "slots": 190
+      },
+      "at": "2026-12-09T14:35:46.566Z"
+    },
+    {
+      "id": "cold-script-budget",
+      "title": "前三秒已加载脚本解压合计至多 144 KiB",
+      "passed": true,
+      "details": {
+        "bytes": 13767,
+        "kiB": 13.44,
+        "scripts": [
+          [
+            "bootstrap.js",
+            4967
+          ],
+          [
+            "api.js",
+            3228
+          ],
+          [
+            "directory.js",
+            5572
+          ]
+        ]
+      },
+      "at": "2026-12-09T14:35:49.874Z"
+    },
+    {
+      "id": "cold-no-calendar-far-data",
+      "title": "仅翻看楼宇时未加载日历编辑资源或日历/远周数据",
+      "passed": true,
+      "details": {
+        "coldApiPaths": [
+          "/api/buildings"
+        ],
+        "calendarEditorLoaded": false
+      },
+      "at": "2026-12-09T14:35:49.875Z"
+    },
+    {
+      "id": "header-stable-1440",
+      "title": "1440×900 下打开长楼宇名日历后返回按钮与搜索框移动 ≤8 CSS px",
+      "passed": true,
+      "details": {
+        "back": {
+          "dx": 0,
+          "dy": 0,
+          "maxAxis": 0,
+          "distance": 0
+        },
+        "search": {
+          "dx": 0,
+          "dy": 0,
+          "maxAxis": 0,
+          "distance": 0
+        },
+        "maxDistance": 0,
+        "maxAxis": 0
+      },
+      "at": "2026-12-09T14:35:50.106Z"
+    },
+    {
+      "id": "header-stable-390",
+      "title": "390×844 下打开长楼宇名日历后返回按钮与搜索框移动 ≤8 CSS px",
+      "passed": true,
+      "details": {
+        "back": {
+          "dx": 0,
+          "dy": 0,
+          "maxAxis": 0,
+          "distance": 0
+        },
+        "search": {
+          "dx": 0,
+          "dy": 0,
+          "maxAxis": 0,
+          "distance": 0
+        },
+        "maxDistance": 0,
+        "maxAxis": 0
+      },
+      "at": "2026-12-09T14:35:50.813Z"
+    },
+    {
+      "id": "keyboard-room-arrow",
+      "title": "窄屏方向键可滚动并选择尚未展开的最后房间 B1-R05",
+      "passed": true,
+      "details": {
+        "tag": "BUTTON",
+        "id": null,
+        "slotId": null,
+        "roomId": "B1-R05",
+        "roomButton": "B1-R05",
+        "text": "合奏小厅 105\n            Ensemble 105 · 2F · 30人\n          \n          38 可办",
+        "rect": {
+          "x": 177,
+          "y": 809.796875,
+          "width": 190,
+          "height": 91.875
+        }
+      },
+      "at": "2026-12-09T14:35:50.864Z"
+    },
+    {
+      "id": "keyboard-tab-to-slot",
+      "title": "键盘 Tab 可到达 B1-R05 的首个时段按钮",
+      "passed": true,
+      "details": {
+        "tag": "BUTTON",
+        "id": null,
+        "slotId": "B1-R05@1793016000000",
+        "roomId": "B1-R05",
+        "roomButton": null,
+        "text": "08:00–09:00\n        EDT UTC−04:00\n        可预约 · 安静",
+        "rect": {
+          "x": 36,
+          "y": 1168.4375,
+          "width": 318,
+          "height": 85.65625
+        }
+      },
+      "at": "2026-12-09T14:35:50.870Z"
+    },
+    {
+      "id": "keyboard-submit-identity-390",
+      "title": "390×844 键盘读到的房间与当前焦点、选择面板和提交身份一致",
+      "passed": true,
+      "details": {
+        "target": {
+          "roomId": "B1-R05",
+          "slotId": "B1-R05@1793016000000"
+        },
+        "focusAfterEnter": {
+          "tag": "BUTTON",
+          "id": null,
+          "slotId": "B1-R05@1793016000000",
+          "roomId": "B1-R05",
+          "roomButton": null,
+          "text": "08:00–09:00\n        EDT UTC−04:00\n        可预约 · 安静",
+          "rect": {
+            "x": 36,
+            "y": 1168.4375,
+            "width": 318,
+            "height": 85.65625
+          }
+        },
+        "panel": {
+          "panelRoom": "B1-R05",
+          "panelSlot": "B1-R05@1793016000000",
+          "controller": {
+            "roomId": "B1-R05",
+            "slotId": "B1-R05@1793016000000",
+            "wallKey": "2026-10-26T08:00",
+            "roomName": "合奏小厅 105",
+            "slot": {
+              "id": "B1-R05@1793016000000",
+              "roomId": "B1-R05",
+              "buildingId": "B1",
+              "weekStart": "2026-10-26",
+              "dayIndex": 0,
+              "quiet": true,
+              "tags": [
+                "合奏",
+                "演出",
+                "安静"
+              ],
+              "date": "2026-10-26",
+              "endDate": "2026-10-26",
+              "wallStart": "08:00",
+              "wallEnd": "09:00",
+              "wallKey": "2026-10-26T08:00",
+              "endWallKey": "2026-10-26T09:00",
+              "startUtc": "2026-10-26T12:00:00.000Z",
+              "endUtc": "2026-10-26T13:00:00.000Z",
+              "durationMin": 60,
+              "timeZone": "America/New_York",
+              "offsetMinutes": -240,
+              "endOffsetMinutes": -240,
+              "tzAbbr": "EDT",
+              "endTzAbbr": "EDT",
+              "occurrence": null,
+              "repeatedWall": false,
+              "kind": "regular"
+            },
+            "availability": {
+              "effectiveStatus": "available",
+              "status": "available",
+              "roomEnabled": true
+            }
+          }
+        },
+        "match": true
+      },
+      "at": "2026-12-09T14:35:50.879Z"
+    },
+    {
+      "id": "responsive-toggle-1-1440",
+      "title": "第 1 次窄宽切换（1440×900）焦点/选择/可见表项一致",
+      "passed": true,
+      "details": {
+        "focus": {
+          "slot": "B1-R05@1793016000000",
+          "room": "B1-R05"
+        },
+        "panel": {
+          "room": "B1-R05",
+          "slot": "B1-R05@1793016000000"
+        },
+        "counts": {
+          "rooms": "5/5",
+          "slots": "38/38",
+          "visibleSlots": 18
+        },
+        "scrollWidth": 1440
+      },
+      "at": "2026-12-09T14:35:51.071Z"
+    },
+    {
+      "id": "responsive-toggle-2-390",
+      "title": "第 2 次窄宽切换（390×844）焦点/选择/可见表项一致",
+      "passed": true,
+      "details": {
+        "focus": {
+          "slot": "B1-R05@1793016000000",
+          "room": "B1-R05"
+        },
+        "panel": {
+          "room": "B1-R05",
+          "slot": "B1-R05@1793016000000"
+        },
+        "counts": {
+          "rooms": "5/5",
+          "slots": "38/38",
+          "visibleSlots": 5
+        },
+        "scrollWidth": 390
+      },
+      "at": "2026-12-09T14:35:51.268Z"
+    },
+    {
+      "id": "responsive-toggle-3-1440",
+      "title": "第 3 次窄宽切换（1440×900）焦点/选择/可见表项一致",
+      "passed": true,
+      "details": {
+        "focus": {
+          "slot": "B1-R05@1793016000000",
+          "room": "B1-R05"
+        },
+        "panel": {
+          "room": "B1-R05",
+          "slot": "B1-R05@1793016000000"
+        },
+        "counts": {
+          "rooms": "5/5",
+          "slots": "38/38",
+          "visibleSlots": 18
+        },
+        "scrollWidth": 1440
+      },
+      "at": "2026-12-09T14:35:51.418Z"
+    },
+    {
+      "id": "responsive-toggle-4-390",
+      "title": "第 4 次窄宽切换（390×844）焦点/选择/可见表项一致",
+      "passed": true,
+      "details": {
+        "focus": {
+          "slot": "B1-R05@1793016000000",
+          "room": "B1-R05"
+        },
+        "panel": {
+          "room": "B1-R05",
+          "slot": "B1-R05@1793016000000"
+        },
+        "counts": {
+          "rooms": "5/5",
+          "slots": "38/38",
+          "visibleSlots": 5
+        },
+        "scrollWidth": 390
+      },
+      "at": "2026-12-09T14:35:51.567Z"
+    },
+    {
+      "id": "responsive-toggle-5-1440",
+      "title": "第 5 次窄宽切换（1440×900）焦点/选择/可见表项一致",
+      "passed": true,
+      "details": {
+        "focus": {
+          "slot": "B1-R05@1793016000000",
+          "room": "B1-R05"
+        },
+        "panel": {
+          "room": "B1-R05",
+          "slot": "B1-R05@1793016000000"
+        },
+        "counts": {
+          "rooms": "5/5",
+          "slots": "38/38",
+          "visibleSlots": 18
+        },
+        "scrollWidth": 1440
+      },
+      "at": "2026-12-09T14:35:51.719Z"
+    },
+    {
+      "id": "responsive-toggle-6-390",
+      "title": "第 6 次窄宽切换（390×844）焦点/选择/可见表项一致",
+      "passed": true,
+      "details": {
+        "focus": {
+          "slot": "B1-R05@1793016000000",
+          "room": "B1-R05"
+        },
+        "panel": {
+          "room": "B1-R05",
+          "slot": "B1-R05@1793016000000"
+        },
+        "counts": {
+          "rooms": "5/5",
+          "slots": "38/38",
+          "visibleSlots": 5
+        },
+        "scrollWidth": 390
+      },
+      "at": "2026-12-09T14:35:51.868Z"
+    },
+    {
+      "id": "responsive-toggle-7-1440",
+      "title": "第 7 次窄宽切换（1440×900）焦点/选择/可见表项一致",
+      "passed": true,
+      "details": {
+        "focus": {
+          "slot": "B1-R05@1793016000000",
+          "room": "B1-R05"
+        },
+        "panel": {
+          "room": "B1-R05",
+          "slot": "B1-R05@1793016000000"
+        },
+        "counts": {
+          "rooms": "5/5",
+          "slots": "38/38",
+          "visibleSlots": 18
+        },
+        "scrollWidth": 1440
+      },
+      "at": "2026-12-09T14:35:52.017Z"
+    },
+    {
+      "id": "responsive-toggle-8-390",
+      "title": "第 8 次窄宽切换（390×844）焦点/选择/可见表项一致",
+      "passed": true,
+      "details": {
+        "focus": {
+          "slot": "B1-R05@1793016000000",
+          "room": "B1-R05"
+        },
+        "panel": {
+          "room": "B1-R05",
+          "slot": "B1-R05@1793016000000"
+        },
+        "counts": {
+          "rooms": "5/5",
+          "slots": "38/38",
+          "visibleSlots": 5
+        },
+        "scrollWidth": 390
+      },
+      "at": "2026-12-09T14:35:52.167Z"
+    },
+    {
+      "id": "responsive-eight-toggles",
+      "title": "八次窄宽切换全部保持视图、焦点和提交身份一致",
+      "passed": true,
+      "details": {
+        "count": 8
+      },
+      "at": "2026-12-09T14:35:52.191Z"
+    },
+    {
+      "id": "keyboard-identity-1440",
+      "title": "1440×900 键盘导航到最后房间时段后身份一致",
+      "passed": true,
+      "details": {
+        "wideTab": {
+          "tag": "BUTTON",
+          "id": null,
+          "slotId": "B1-R05@1793016000000",
+          "roomId": "B1-R05",
+          "roomButton": null,
+          "text": "08:00–09:00\n        EDT UTC−04:00\n        可预约 · 安静",
+          "rect": {
+            "x": 354,
+            "y": 592.59375,
+            "width": 158.75,
+            "height": 89.203125
+          }
+        },
+        "wideKeyboard": {
+          "panelRoom": "B1-R05",
+          "panelSlot": "B1-R05@1793016000000"
+        }
+      },
+      "at": "2026-12-09T14:35:52.790Z"
+    },
+    {
+      "id": "keyboard-focus-confirm",
+      "title": "键盘可从当前时段继续 Tab 到提交按钮，焦点身份未被响应式重排改变",
+      "passed": true,
+      "details": {
+        "tag": "BUTTON",
+        "id": "confirm-booking",
+        "slotId": null,
+        "roomId": null,
+        "roomButton": null,
+        "text": "确认安静时段并生成凭条",
+        "rect": {
+          "x": 1083,
+          "y": 774.015625,
+          "width": 306,
+          "height": 42.796875
+        }
+      },
+      "at": "2026-12-09T14:35:52.937Z"
+    },
+    {
+      "id": "keyboard-actual-submission",
+      "title": "键盘滚动选择的 B1-R05 时段经键盘提交后，凭条房间/slotId/时区与焦点一致",
+      "passed": true,
+      "details": {
+        "reviewer": "键盘评审-赵",
+        "expectedRoomId": "B1-R05",
+        "expectedSlotId": "B1-R05@1793016000000",
+        "focusOnConfirm": {
+          "tag": "BUTTON",
+          "id": "confirm-booking",
+          "slotId": null,
+          "roomId": null,
+          "roomButton": null,
+          "text": "确认安静时段并生成凭条",
+          "rect": {
+            "x": 1083,
+            "y": 774.015625,
+            "width": 306,
+            "height": 42.796875
+          }
+        },
+        "httpStatus": 201,
+        "code": "RR-3D19A79F",
+        "receipt": {
+          "roomId": "B1-R05",
+          "slotId": "B1-R05@1793016000000",
+          "roomName": "合奏小厅 105",
+          "wallIdentity": "2026-10-26 08:00–09:00 @ America/New_York (-04:00)",
+          "timezone": "America/New_York",
+          "startUtc": "2026-10-26T12:00:00.000Z",
+          "verified": true
+        }
+      },
+      "at": "2026-12-09T14:35:53.117Z"
+    },
+    {
+      "id": "direct-far-request-scope",
+      "title": "直跳第 12 周只读取 B4 目标周日历与所选凭条，不读目录/其他周",
+      "passed": true,
+      "details": {
+        "farApi": [
+          "GET /api/receipts/RR-25234826",
+          "GET /api/calendar"
+        ],
+        "farState": {
+          "buildingId": "B4",
+          "weekStart": "2026-11-30",
+          "selectedRoomId": "B4-R02",
+          "selectedSlotId": "B4-R02@1796043600000",
+          "revision": 4,
+          "loadSeq": 1,
+          "staleIgnored": [],
+          "dataLoaded": true
+        }
+      },
+      "at": "2026-12-09T14:35:53.752Z"
+    },
+    {
+      "id": "duplicate-1-booked",
+      "title": "第一次同名 01:00（EDT/-04:00, 05:00Z）办理成功并生成凭条",
+      "passed": true,
+      "details": {
+        "httpStatus": 201,
+        "code": "RR-13A2D390",
+        "slot": {
+          "id": "B1-R01@1793509200000",
+          "roomId": "B1-R01",
+          "buildingId": "B1",
+          "weekStart": "2026-10-26",
+          "dayIndex": 6,
+          "quiet": true,
+          "tags": [
+            "钢琴",
+            "安静",
+            "评审",
+            "DST回拨",
+            "重名墙上时刻"
+          ],
+          "duplicateGroup": "dst-fallback-2026-11-01T01:00",
+          "duplicateIndex": 1,
+          "duplicateLabel": "第一次 01:00（EDT）",
+          "date": "2026-11-01",
+          "endDate": "2026-11-01",
+          "wallStart": "01:00",
+          "wallEnd": "01:45",
+          "wallKey": "2026-11-01T01:00",
+          "endWallKey": "2026-11-01T01:45",
+          "startUtc": "2026-11-01T05:00:00.000Z",
+          "endUtc": "2026-11-01T05:45:00.000Z",
+          "durationMin": 45,
+          "timeZone": "America/New_York",
+          "offsetMinutes": -240,
+          "endOffsetMinutes": -240,
+          "tzAbbr": "EDT",
+          "endTzAbbr": "EDT",
+          "occurrence": 1,
+          "repeatedWall": true,
+          "kind": "dst-repeat",
+          "roomName": "钢琴排练室 101",
+          "roomShortName": "Piano 101"
+        }
+      },
+      "at": "2026-12-09T14:35:54.068Z"
+    },
+    {
+      "id": "duplicate-2-booked",
+      "title": "第二次同名 01:00（EST/-05:00, 06:00Z）办理成功，且与第一张凭条身份不同",
+      "passed": true,
+      "details": {
+        "httpStatus": 201,
+        "code": "RR-6E4E8063",
+        "slot": {
+          "id": "B1-R01@1793512800000",
+          "roomId": "B1-R01",
+          "buildingId": "B1",
+          "weekStart": "2026-10-26",
+          "dayIndex": 6,
+          "quiet": true,
+          "tags": [
+            "钢琴",
+            "安静",
+            "评审",
+            "DST回拨",
+            "重名墙上时刻"
+          ],
+          "duplicateGroup": "dst-fallback-2026-11-01T01:00",
+          "duplicateIndex": 2,
+          "duplicateLabel": "第二次 01:00（EST）",
+          "date": "2026-11-01",
+          "endDate": "2026-11-01",
+          "wallStart": "01:00",
+          "wallEnd": "01:45",
+          "wallKey": "2026-11-01T01:00",
+          "endWallKey": "2026-11-01T01:45",
+          "startUtc": "2026-11-01T06:00:00.000Z",
+          "endUtc": "2026-11-01T06:45:00.000Z",
+          "durationMin": 45,
+          "timeZone": "America/New_York",
+          "offsetMinutes": -300,
+          "endOffsetMinutes": -300,
+          "tzAbbr": "EST",
+          "endTzAbbr": "EST",
+          "occurrence": 2,
+          "repeatedWall": true,
+          "kind": "dst-repeat",
+          "roomName": "钢琴排练室 101",
+          "roomShortName": "Piano 101"
+        },
+        "sameWallKey": true
+      },
+      "at": "2026-12-09T14:35:54.940Z"
+    },
+    {
+      "id": "browser-back-identity",
+      "title": "浏览器回退从日历返回凭条后仍核对到同一重名时段 slotId",
+      "passed": true,
+      "details": {
+        "code2": "RR-6E4E8063",
+        "backReceiptSlot": "B1-R01@1793512800000"
+      },
+      "at": "2026-12-09T14:35:55.128Z"
+    },
+    {
+      "id": "stale-release-guard",
+      "title": "松开时段后的迟到旧快照被版本/序号守卫丢弃，UI 与服务器均为 released/available",
+      "passed": true,
+      "details": {
+        "staleReleaseAudit": {
+          "controller": {
+            "buildingId": "B3",
+            "weekStart": "2026-09-14",
+            "selectedRoomId": "B3-R02",
+            "selectedSlotId": "B3-R02@1789387200000",
+            "revision": 11,
+            "loadSeq": 2,
+            "staleIgnored": [
+              {
+                "kind": "revision",
+                "payloadRevision": 10,
+                "currentRevision": 11,
+                "at": 1796826958344
+              }
+            ],
+            "dataLoaded": true
+          },
+          "buttonStatus": "available",
+          "panelSlot": "B3-R02@1789387200000",
+          "releaseButtonExists": false,
+          "feedback": "凭条 RR-1CF5569D 已松开；该 slotId 现在对应服务器实办后的可办状态。"
+        },
+        "serverStatus": "released"
+      },
+      "at": "2026-12-09T14:35:58.885Z"
+    },
+    {
+      "id": "fresh-refresh-after-release",
+      "title": "解除路由延迟后的新鲜刷新确认时段为 available",
+      "passed": true,
+      "details": {
+        "freshReleaseStatus": "available"
+      },
+      "at": "2026-12-09T14:35:59.288Z"
+    },
+    {
+      "id": "stale-maintenance-guard",
+      "title": "临时停用相邻房间后的迟到回复不能把 B1-R03 重新标成可用",
+      "passed": true,
+      "details": {
+        "staleIgnored": [
+          {
+            "kind": "revision",
+            "payloadRevision": 11,
+            "currentRevision": 12,
+            "at": 1796826961727
+          }
+        ],
+        "slotStatus": "room-disabled",
+        "roomPill": "已停用：验收：相邻房间临时停用",
+        "disableButtonExists": false,
+        "enableButtonExists": true
+      },
+      "at": "2026-12-09T14:36:02.272Z"
+    },
+    {
+      "id": "maintenance-restored",
+      "title": "相邻房间可恢复启用且后续值班状态正确",
+      "passed": true,
+      "details": null,
+      "at": "2026-12-09T14:36:02.434Z"
+    },
+    {
+      "id": "race-one-winner",
+      "title": "两位评审同时竞争同一时段时只有一份确认（201/409）",
+      "passed": true,
+      "details": [
+        {
+          "reviewer": "评审员-甲",
+          "status": 201,
+          "receipt": "RR-930182CC"
+        },
+        {
+          "reviewer": "评审员-乙",
+          "status": 409,
+          "code": "SLOT_TAKEN",
+          "existing": "RR-930182CC"
+        }
+      ],
+      "at": "2026-12-09T14:36:03.260Z"
+    },
+    {
+      "id": "race-server-state",
+      "title": "服务器对竞争 slotId 只保留一份有效预约，冲突方看到同一 winner 凭条",
+      "passed": true,
+      "details": {
+        "availability": {
+          "effectiveStatus": "booked",
+          "status": "booked",
+          "roomEnabled": true,
+          "reservationCode": "RR-930182CC",
+          "reviewerName": "评审员-甲",
+          "handoffStatus": "none",
+          "deskStatus": "pending"
+        },
+        "activeRaceBookings": [
+          {
+            "code": "RR-930182CC",
+            "status": "confirmed",
+            "handoffStatus": "none",
+            "deskStatus": "pending",
+            "reviewer": {
+              "id": "rv-9eeb32a4-d36d-439d-8a2a-24461968038e",
+              "name": "评审员-甲"
+            },
+            "buildingId": "B4",
+            "roomId": "B4-R01",
+            "roomName": "研讨排练室 401",
+            "slotId": "B4-R01@1796043600000",
+            "wallIdentity": "2026-11-30 08:00–09:00 @ America/New_York (-05:00)",
+            "wallStart": "08:00",
+            "wallEnd": "09:00",
+            "date": "2026-11-30",
+            "timeZone": "America/New_York",
+            "offsetMinutes": -300,
+            "tzAbbr": "EST",
+            "startUtc": "2026-11-30T13:00:00.000Z",
+            "endUtc": "2026-11-30T14:00:00.000Z",
+            "createdAt": "2026-12-09T14:36:03.242Z",
+            "handedAt": null,
+            "receivedAt": null,
+            "releasedAt": null
+          }
+        ],
+        "winnerCode": "RR-930182CC"
+      },
+      "at": "2026-12-09T14:36:03.291Z"
+    },
+    {
+      "id": "desk-duplicate-handoffs",
+      "title": "值班台按凭条核对并接收两次重名时段交接，房间/slotId/时区全部一致",
+      "passed": true,
+      "details": {
+        "RR-13A2D390": {
+          "code": "RR-13A2D390",
+          "verified": true,
+          "checks": {
+            "receiptExists": true,
+            "roomIdMatches": true,
+            "slotIdMatches": true,
+            "wallTimeIdentityMatches": true,
+            "timeZoneMatches": true,
+            "actualInstantMatches": true,
+            "reservationActive": true,
+            "roomCurrentlyEnabled": true
+          },
+          "deskStatus": "received",
+          "handoffStatus": "handed",
+          "roomId": "B1-R01",
+          "slotId": "B1-R01@1793509200000",
+          "timezone": "America/New_York",
+          "startUtc": "2026-11-01T05:00:00.000Z"
+        },
+        "RR-6E4E8063": {
+          "code": "RR-6E4E8063",
+          "verified": true,
+          "checks": {
+            "receiptExists": true,
+            "roomIdMatches": true,
+            "slotIdMatches": true,
+            "wallTimeIdentityMatches": true,
+            "timeZoneMatches": true,
+            "actualInstantMatches": true,
+            "reservationActive": true,
+            "roomCurrentlyEnabled": true
+          },
+          "deskStatus": "received",
+          "handoffStatus": "handed",
+          "roomId": "B1-R01",
+          "slotId": "B1-R01@1793512800000",
+          "timezone": "America/New_York",
+          "startUtc": "2026-11-01T06:00:00.000Z"
+        },
+        "RR-930182CC": {
+          "code": "RR-930182CC",
+          "verified": true,
+          "checks": {
+            "receiptExists": true,
+            "roomIdMatches": true,
+            "slotIdMatches": true,
+            "wallTimeIdentityMatches": true,
+            "timeZoneMatches": true,
+            "actualInstantMatches": true,
+            "reservationActive": true,
+            "roomCurrentlyEnabled": true
+          },
+          "deskStatus": "received",
+          "handoffStatus": "handed",
+          "roomId": "B4-R01",
+          "slotId": "B4-R01@1796043600000",
+          "timezone": "America/New_York",
+          "startUtc": "2026-11-30T13:00:00.000Z"
+        },
+        "RR-25234826": {
+          "code": "RR-25234826",
+          "verified": true,
+          "checks": {
+            "receiptExists": true,
+            "roomIdMatches": true,
+            "slotIdMatches": true,
+            "wallTimeIdentityMatches": true,
+            "timeZoneMatches": true,
+            "actualInstantMatches": true,
+            "reservationActive": true,
+            "roomCurrentlyEnabled": true
+          },
+          "deskStatus": "received",
+          "handoffStatus": "handed",
+          "roomId": "B4-R02",
+          "slotId": "B4-R02@1796043600000",
+          "timezone": "America/New_York",
+          "startUtc": "2026-11-30T13:00:00.000Z"
+        }
+      },
+      "at": "2026-12-09T14:36:08.488Z"
+    },
+    {
+      "id": "desk-race-winner",
+      "title": "值班台接收竞争获胜凭条且核对到正确房间和时段",
+      "passed": true,
+      "details": {
+        "code": "RR-930182CC",
+        "verified": true,
+        "checks": {
+          "receiptExists": true,
+          "roomIdMatches": true,
+          "slotIdMatches": true,
+          "wallTimeIdentityMatches": true,
+          "timeZoneMatches": true,
+          "actualInstantMatches": true,
+          "reservationActive": true,
+          "roomCurrentlyEnabled": true
+        },
+        "deskStatus": "received",
+        "handoffStatus": "handed",
+        "roomId": "B4-R01",
+        "slotId": "B4-R01@1796043600000",
+        "timezone": "America/New_York",
+        "startUtc": "2026-11-30T13:00:00.000Z"
+      },
+      "at": "2026-12-09T14:36:08.488Z"
+    },
+    {
+      "id": "desk-far-receipt",
+      "title": "远周直跳关联凭条可在值班台核对并完成接收",
+      "passed": true,
+      "details": {
+        "code": "RR-25234826",
+        "verified": true,
+        "checks": {
+          "receiptExists": true,
+          "roomIdMatches": true,
+          "slotIdMatches": true,
+          "wallTimeIdentityMatches": true,
+          "timeZoneMatches": true,
+          "actualInstantMatches": true,
+          "reservationActive": true,
+          "roomCurrentlyEnabled": true
+        },
+        "deskStatus": "received",
+        "handoffStatus": "handed",
+        "roomId": "B4-R02",
+        "slotId": "B4-R02@1796043600000",
+        "timezone": "America/New_York",
+        "startUtc": "2026-11-30T13:00:00.000Z"
+      },
+      "at": "2026-12-09T14:36:08.488Z"
+    },
+    {
+      "id": "desk-released-rejected",
+      "title": "后来查看的值班员看到已松开凭条为异常且不能接收，不会接错预约",
+      "passed": true,
+      "details": {
+        "status": "released",
+        "checks": {
+          "receiptExists": true,
+          "roomIdMatches": true,
+          "slotIdMatches": true,
+          "wallTimeIdentityMatches": true,
+          "timeZoneMatches": true,
+          "actualInstantMatches": true,
+          "reservationActive": false,
+          "roomCurrentlyEnabled": true
+        }
+      },
+      "at": "2026-12-09T14:36:09.423Z"
+    },
+    {
+      "id": "persistence-refresh",
+      "title": "已确认并接收的预约在设备刷新后仍可按凭条核对",
+      "passed": true,
+      "details": {
+        "code": "RR-13A2D390",
+        "slotId": "B1-R01@1793509200000",
+        "timezone": "America/New_York",
+        "verified": "true",
+        "received": true
+      },
+      "at": "2026-12-09T14:36:10.634Z"
+    },
+    {
+      "id": "memory-eight-roundtrips",
+      "title": "八轮日历/目录往返并 GC 后留存堆额外使用 ≤16 MiB",
+      "passed": true,
+      "details": {
+        "gcAvailable": true,
+        "baseline": {
+          "usedJSHeapSize": 2012528,
+          "totalJSHeapSize": 4085236,
+          "jsHeapSizeLimit": 4395630592
+        },
+        "after": {
+          "usedJSHeapSize": 2443498,
+          "totalJSHeapSize": 6740878,
+          "jsHeapSizeLimit": 4395630592
+        },
+        "baselineUsedJSHeapBytes": 2012528,
+        "afterUsedJSHeapBytes": 2443498,
+        "retainedExtraBytes": 430970,
+        "retainedExtraMiB": 0.411,
+        "limitMiB": 16,
+        "roundTrips": [
+          {
+            "round": 1,
+            "buildingId": "B2"
+          },
+          {
+            "round": 2,
+            "buildingId": "B3"
+          },
+          {
+            "round": 3,
+            "buildingId": "B4"
+          },
+          {
+            "round": 4,
+            "buildingId": "B1"
+          },
+          {
+            "round": 5,
+            "buildingId": "B2"
+          },
+          {
+            "round": 6,
+            "buildingId": "B3"
+          },
+          {
+            "round": 7,
+            "buildingId": "B4"
+          },
+          {
+            "round": 8,
+            "buildingId": "B1"
+          }
+        ]
+      },
+      "at": "2026-12-09T14:36:12.907Z"
+    },
+    {
+      "id": "request-range-comparison",
+      "title": "已记录首次可办、暖返回与两人竞争的真实请求范围",
+      "passed": true,
+      "details": {
+        "firstAvailable": [
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B1&week=2026-10-26"
+          },
+          {
+            "method": "POST",
+            "status": 201,
+            "path": "/api/reservations"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/receipts/RR-13A2D390"
+          },
+          {
+            "method": "POST",
+            "status": 200,
+            "path": "/api/reservations/RR-3D19A79F/handoff"
+          },
+          {
+            "method": "POST",
+            "status": 200,
+            "path": "/api/reservations/RR-13A2D390/handoff"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/receipts/RR-13A2D390"
+          }
+        ],
+        "warmReturn": [
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B1&week=2026-10-26"
+          }
+        ],
+        "race": [
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B4&week=2026-11-30"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B4&week=2026-11-30"
+          },
+          {
+            "method": "POST",
+            "status": 201,
+            "path": "/api/reservations"
+          },
+          {
+            "method": "POST",
+            "status": 409,
+            "path": "/api/reservations"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B4&week=2026-11-30"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/receipts/RR-930182CC"
+          },
+          {
+            "method": "POST",
+            "status": 200,
+            "path": "/api/reservations/RR-930182CC/handoff"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/receipts/RR-930182CC"
+          }
+        ]
+      },
+      "at": "2026-12-09T14:36:12.966Z"
+    }
+  ],
+  "metrics": {
+    "wideHeaderMovement": {
+      "back": {
+        "dx": 0,
+        "dy": 0,
+        "maxAxis": 0,
+        "distance": 0
+      },
+      "search": {
+        "dx": 0,
+        "dy": 0,
+        "maxAxis": 0,
+        "distance": 0
+      },
+      "maxDistance": 0,
+      "maxAxis": 0
+    },
+    "narrowHeaderMovement": {
+      "back": {
+        "dx": 0,
+        "dy": 0,
+        "maxAxis": 0,
+        "distance": 0
+      },
+      "search": {
+        "dx": 0,
+        "dy": 0,
+        "maxAxis": 0,
+        "distance": 0
+      },
+      "maxDistance": 0,
+      "maxAxis": 0
+    },
+    "keyboardBookingCode": "RR-3D19A79F",
+    "requestRanges": {
+      "cold-directory": {
+        "requestCount": 6,
+        "failedCount": 0,
+        "api": [
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/buildings"
+          }
+        ],
+        "scriptCount": 3,
+        "documentCount": 1
+      },
+      "first-available": {
+        "requestCount": 6,
+        "failedCount": 0,
+        "api": [
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B1&week=2026-10-26"
+          },
+          {
+            "method": "POST",
+            "status": 201,
+            "path": "/api/reservations"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/receipts/RR-13A2D390"
+          },
+          {
+            "method": "POST",
+            "status": 200,
+            "path": "/api/reservations/RR-3D19A79F/handoff"
+          },
+          {
+            "method": "POST",
+            "status": 200,
+            "path": "/api/reservations/RR-13A2D390/handoff"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/receipts/RR-13A2D390"
+          }
+        ],
+        "scriptCount": 0,
+        "documentCount": 0
+      },
+      "warm-return": {
+        "requestCount": 6,
+        "failedCount": 0,
+        "api": [
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B1&week=2026-10-26"
+          }
+        ],
+        "scriptCount": 3,
+        "documentCount": 1
+      },
+      "race": {
+        "requestCount": 19,
+        "failedCount": 0,
+        "api": [
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B4&week=2026-11-30"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B4&week=2026-11-30"
+          },
+          {
+            "method": "POST",
+            "status": 201,
+            "path": "/api/reservations"
+          },
+          {
+            "method": "POST",
+            "status": 409,
+            "path": "/api/reservations"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B4&week=2026-11-30"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/receipts/RR-930182CC"
+          },
+          {
+            "method": "POST",
+            "status": 200,
+            "path": "/api/reservations/RR-930182CC/handoff"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/receipts/RR-930182CC"
+          }
+        ],
+        "scriptCount": 7,
+        "documentCount": 2
+      },
+      "direct-far-week": {
+        "requestCount": 7,
+        "failedCount": 0,
+        "api": [
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/receipts/RR-25234826"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B4&week=2026-11-30"
+          }
+        ],
+        "scriptCount": 3,
+        "documentCount": 1
+      },
+      "stale-state": {
+        "requestCount": 18,
+        "failedCount": 0,
+        "api": [
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B3&week=2026-09-14"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B3&week=2026-09-14"
+          },
+          {
+            "method": "POST",
+            "status": 200,
+            "path": "/api/reservations/RR-1CF5569D/release"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B3&week=2026-09-14"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B1&week=2026-10-26"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B1&week=2026-10-26"
+          },
+          {
+            "method": "POST",
+            "status": 200,
+            "path": "/api/rooms/B1-R03/maintenance"
+          },
+          {
+            "method": "POST",
+            "status": 200,
+            "path": "/api/rooms/B1-R03/maintenance"
+          }
+        ],
+        "scriptCount": 6,
+        "documentCount": 2
+      },
+      "desk-handoff": {
+        "requestCount": 19,
+        "failedCount": 0,
+        "api": [
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/desk/queue"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/receipts/RR-13A2D390"
+          },
+          {
+            "method": "POST",
+            "status": 200,
+            "path": "/api/desk/receipts/RR-13A2D390/receive"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/desk/queue"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/receipts/RR-6E4E8063"
+          },
+          {
+            "method": "POST",
+            "status": 200,
+            "path": "/api/desk/receipts/RR-6E4E8063/receive"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/desk/queue"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/receipts/RR-930182CC"
+          },
+          {
+            "method": "POST",
+            "status": 200,
+            "path": "/api/desk/receipts/RR-930182CC/receive"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/desk/queue"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/receipts/RR-25234826"
+          },
+          {
+            "method": "POST",
+            "status": 200,
+            "path": "/api/desk/receipts/RR-25234826/receive"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/desk/queue"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/receipts/RR-1CF5569D"
+          }
+        ],
+        "scriptCount": 3,
+        "documentCount": 1
+      },
+      "persistence-refresh": {
+        "requestCount": 12,
+        "failedCount": 0,
+        "api": [
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/receipts/RR-13A2D390"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/receipts/RR-13A2D390"
+          }
+        ],
+        "scriptCount": 6,
+        "documentCount": 2
+      },
+      "memory-roundtrip": {
+        "requestCount": 23,
+        "failedCount": 0,
+        "api": [
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/buildings"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B2&week=2026-09-14"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/buildings"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B3&week=2026-09-14"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/buildings"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B4&week=2026-09-14"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/buildings"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B1&week=2026-09-14"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/buildings"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B2&week=2026-09-14"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/buildings"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B3&week=2026-09-14"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/buildings"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B4&week=2026-09-14"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/buildings"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B1&week=2026-09-14"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/buildings"
+          }
+        ],
+        "scriptCount": 4,
+        "documentCount": 1
+      },
+      "browser-back": {
+        "requestCount": 2,
+        "failedCount": 0,
+        "api": [
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/calendar?buildingId=B1&week=2026-10-26"
+          },
+          {
+            "method": "GET",
+            "status": 200,
+            "path": "/api/receipts/RR-6E4E8063"
+          }
+        ],
+        "scriptCount": 0,
+        "documentCount": 0
+      }
+    },
+    "duplicateCodes": {
+      "code1": "RR-13A2D390",
+      "code2": "RR-6E4E8063"
+    },
+    "raceWinnerCode": "RR-930182CC",
+    "farCode": "RR-25234826",
+    "staleCode": "RR-1CF5569D",
+    "serverLogTail": [
+      "Campus rehearsal booking station: http://127.0.0.1:4173 (state=/workspace/evidence/accept-state.json, delay=140ms)\n"
+    ],
+    "har": {
+      "entryCount": 149,
+      "initialScriptBytes": 13767,
+      "initialScriptLimitPass": true
+    }
+  },
+  "artifacts": {
+    "01-cold-directory-1440.png": "/workspace/evidence/01-cold-directory-1440.png",
+    "02-calendar-long-name-1440.png": "/workspace/evidence/02-calendar-long-name-1440.png",
+    "03-keyboard-last-room-390.png": "/workspace/evidence/03-keyboard-last-room-390.png",
+    "04-toggle-1-1440.png": "/workspace/evidence/04-toggle-1-1440.png",
+    "04-toggle-8-390.png": "/workspace/evidence/04-toggle-8-390.png",
+    "05-keyboard-last-room-1440.png": "/workspace/evidence/05-keyboard-last-room-1440.png",
+    "05b-keyboard-submission-receipt-1440.png": "/workspace/evidence/05b-keyboard-submission-receipt-1440.png",
+    "06-direct-far-week-with-receipt.png": "/workspace/evidence/06-direct-far-week-with-receipt.png",
+    "07-duplicate-first-edt-receipt.png": "/workspace/evidence/07-duplicate-first-edt-receipt.png",
+    "08-duplicate-second-est-receipt-390.png": "/workspace/evidence/08-duplicate-second-est-receipt-390.png",
+    "09-warm-return-booked-duplicate.png": "/workspace/evidence/09-warm-return-booked-duplicate.png",
+    "10-stale-release-not-resurrected.png": "/workspace/evidence/10-stale-release-not-resurrected.png",
+    "11-stale-adjacent-room-disabled-390.png": "/workspace/evidence/11-stale-adjacent-room-disabled-390.png",
+    "12-race-winner-receipt.png": "/workspace/evidence/12-race-winner-receipt.png",
+    "13-race-loser-conflict.png": "/workspace/evidence/13-race-loser-conflict.png",
+    "14-desk-queue.png": "/workspace/evidence/14-desk-queue.png",
+    "15-desk-verification.png": "/workspace/evidence/15-desk-verification.png",
+    "16-receipt-after-refresh-390.png": "/workspace/evidence/16-receipt-after-refresh-390.png",
+    "17-memory-roundtrip.png": "/workspace/evidence/17-memory-roundtrip.png"
+  },
+  "phases": {},
+  "fatal": null,
+  "finishedAt": "2026-12-09T14:36:13.064Z",
+  "summary": {
+    "checksTotal": 41,
+    "checksPassed": 41,
+    "checksFailed": 0,
+    "success": true
+  }
+}
